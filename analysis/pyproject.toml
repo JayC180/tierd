@@ -1,0 +1,6 @@
+[project]
+name = "tierd-analysis"
+version = "0.1.0"
+description = "Analysis scripts for tierd run directories (JSONL + workload logs) and synthetic traces"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "matplotlib>=3.9"]
